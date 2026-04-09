@@ -1,0 +1,5 @@
+{
+  "name": "X Video Downloader",
+  "description": "Download videos from X (Twitter) easily. Just paste the link and choose your quality.",
+  "requestFramePermissions": []
+}
